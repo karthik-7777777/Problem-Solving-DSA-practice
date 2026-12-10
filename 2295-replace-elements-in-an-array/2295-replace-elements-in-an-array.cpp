@@ -13,7 +13,6 @@ public:
         for(auto i:temp){
             ans[i.second]=i.first;
         }
-        // for(int i=0;i<n;i++)cout << ans[i] << " ";
         return ans;
     }
 };
